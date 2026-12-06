@@ -1,0 +1,10 @@
+{
+  "name": "AniTrack",
+  "short_name": "AniTrack",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#090b14",
+  "theme_color": "#090b14",
+  "description": "Private anime watch tracker",
+  "icons": []
+}
